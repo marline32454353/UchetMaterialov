@@ -1,0 +1,10 @@
+C:\Users\znaik\source\repos\UchetMaterialov\UchetMaterialov\obj\Debug\UchetMaterialov.csproj.AssemblyReference.cache
+C:\Users\znaik\source\repos\UchetMaterialov\UchetMaterialov\obj\Debug\UchetMaterialov.Properties.Resources.resources
+C:\Users\znaik\source\repos\UchetMaterialov\UchetMaterialov\obj\Debug\UchetMaterialov.csproj.GenerateResource.cache
+C:\Users\znaik\source\repos\UchetMaterialov\UchetMaterialov\obj\Debug\UchetMaterialov.csproj.CoreCompileInputs.cache
+C:\Users\znaik\source\repos\UchetMaterialov\UchetMaterialov\bin\Debug\UchetMaterialov.exe.config
+C:\Users\znaik\source\repos\UchetMaterialov\UchetMaterialov\bin\Debug\UchetMaterialov.exe
+C:\Users\znaik\source\repos\UchetMaterialov\UchetMaterialov\bin\Debug\UchetMaterialov.pdb
+C:\Users\znaik\source\repos\UchetMaterialov\UchetMaterialov\obj\Debug\UchetMaterialov.exe
+C:\Users\znaik\source\repos\UchetMaterialov\UchetMaterialov\obj\Debug\UchetMaterialov.pdb
+C:\Users\znaik\source\repos\UchetMaterialov\UchetMaterialov\obj\Debug\UchetMaterialov.exe.config
